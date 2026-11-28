@@ -1,2 +1,3 @@
 ﻿Version initiale de l'application.
 Ajout de la fonctionnalite 1.
+Ligne modifiee par B.
